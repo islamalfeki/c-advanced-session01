@@ -68,6 +68,17 @@
              * type.
             */
             #endregion
+
+            #region Q7
+            /*
+             * What is the 'struct' constraint? Write an example.
+             * 
+             * where T : struct -> means T is a value type 
+             */
+
+            StructConstraint<int> structConstraint = new StructConstraint<int>(); // True
+            //StructConstraint<string> structConstraint1 = new StructConstraint<string>(); // error because string is a reference type and T has struct contraint
+            #endregion
         }
     }
 }
