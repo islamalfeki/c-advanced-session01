@@ -31,8 +31,25 @@
              * A generic type can declare more than one type parameter
              */
 
-            Pair<string, int> pair = new("Age", 25);
-            Console.WriteLine(pair);
+            //Pair<string, int> pair = new("Age", 25);
+            //Console.WriteLine(pair);
+            #endregion
+
+            #region Q4
+            /*
+             * What is a generic method? Write Swap<T> method
+             * generic method is a method that declares its own type parameter
+             */
+
+            int a = 5;
+            int b = 3;
+            Console.WriteLine($"A Before Swap : {a}"); // 5
+            Console.WriteLine($"B Before Swap : {b}"); // 3
+            Console.WriteLine();
+            Utility.Swap(ref a, ref b);
+
+            Console.WriteLine($"A After Swap : {a}"); // 3
+            Console.WriteLine($"B After Swap : {b}"); // 5
             #endregion
         }
     }
