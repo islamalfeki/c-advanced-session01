@@ -76,8 +76,18 @@
              * where T : struct -> means T is a value type 
              */
 
-            StructConstraint<int> structConstraint = new StructConstraint<int>(); // True
+            //StructConstraint<int> structConstraint = new StructConstraint<int>(); // True
             //StructConstraint<string> structConstraint1 = new StructConstraint<string>(); // error because string is a reference type and T has struct contraint
+            #endregion
+
+            #region Q8
+            /*
+             * What is the 'class' constraint? Write an example.
+             * where T : class -> means T is a reference type (classes, interfaces, delegates, arrays)  
+            */
+
+            ClassConstraint<string> constraint = new ClassConstraint<string>();
+            //ClassConstraint<int> constraint = new ClassConstraint<int>(); // error int is a value type 
             #endregion
         }
     }
