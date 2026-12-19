@@ -55,10 +55,18 @@
             #region Q5
             // Write a generic method FindMax<T> that finds maximum value
 
-            int[] numbers = { 5, 2, 3, 8, 1, 9, 3 };
-            int max = Utility.FindMax(numbers);
-            Console.WriteLine(max); // 9
+            //int[] numbers = { 5, 2, 3, 8, 1, 9, 3 };
+            //int max = Utility.FindMax(numbers);
+            //Console.WriteLine(max); // 9
 
+            #endregion
+
+            #region Q6
+            /*
+             * What is a generic interface? Write IRepository<T>
+             * A generic interface declares type parameters so implementations can work with any 
+             * type.
+            */
             #endregion
         }
     }
