@@ -86,8 +86,18 @@
              * where T : class -> means T is a reference type (classes, interfaces, delegates, arrays)  
             */
 
-            ClassConstraint<string> constraint = new ClassConstraint<string>();
+            //ClassConstraint<string> constraint = new ClassConstraint<string>();
             //ClassConstraint<int> constraint = new ClassConstraint<int>(); // error int is a value type 
+            #endregion
+
+            #region Q9
+            /*
+             * What is the 'new()' constraint? Write an example
+             * where T : new() requires T to have a public parameterless constructor
+             */
+
+            NewConstraint<List<int>> items = new NewConstraint<List<int>>();
+            List<int> list = items.Create();
             #endregion
         }
     }
