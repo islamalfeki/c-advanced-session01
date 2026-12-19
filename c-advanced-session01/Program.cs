@@ -41,15 +41,24 @@
              * generic method is a method that declares its own type parameter
              */
 
-            int a = 5;
-            int b = 3;
-            Console.WriteLine($"A Before Swap : {a}"); // 5
-            Console.WriteLine($"B Before Swap : {b}"); // 3
-            Console.WriteLine();
-            Utility.Swap(ref a, ref b);
+            //int a = 5;
+            //int b = 3;
+            //Console.WriteLine($"A Before Swap : {a}"); // 5
+            //Console.WriteLine($"B Before Swap : {b}"); // 3
+            //Console.WriteLine();
+            //Utility.Swap(ref a, ref b);
 
-            Console.WriteLine($"A After Swap : {a}"); // 3
-            Console.WriteLine($"B After Swap : {b}"); // 5
+            //Console.WriteLine($"A After Swap : {a}"); // 3
+            //Console.WriteLine($"B After Swap : {b}"); // 5
+            #endregion
+
+            #region Q5
+            // Write a generic method FindMax<T> that finds maximum value
+
+            int[] numbers = { 5, 2, 3, 8, 1, 9, 3 };
+            int max = Utility.FindMax(numbers);
+            Console.WriteLine(max); // 9
+
             #endregion
         }
     }
