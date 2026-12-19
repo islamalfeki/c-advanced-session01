@@ -24,6 +24,16 @@
             #region Q2
             // Write a generic class Container<T> with Add and Get methods.
             #endregion
+
+            #region Q3
+            /*
+             * What are multiple type parameters? Write Pair<TKey, TValue>
+             * A generic type can declare more than one type parameter
+             */
+
+            Pair<string, int> pair = new("Age", 25);
+            Console.WriteLine(pair);
+            #endregion
         }
     }
 }
