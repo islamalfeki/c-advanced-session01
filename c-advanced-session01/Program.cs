@@ -190,9 +190,25 @@ namespace c_advanced_session01
              * In keyword means T can only be used as an input (method parameter)
              */
 
-            IEater<Fruit> fruitEater = new FruitEater();
-            IEater<Apple> appleEater = fruitEater; // contravariance => base to derived
+            //IEater<Fruit> fruitEater = new FruitEater();
+            //IEater<Apple> appleEater = fruitEater; // contravariance => base to derived
             // Fruit eater can be Apple eater
+            #endregion
+
+            #region Q17
+            /*
+             *  What is the difference between covariance and contravariance?
+             *  
+             *  Covariance => * using out keyword so T can only be return type not parameter
+             *                * same direction as inheritance  assign derived to base
+             *                * A provider of apple IS A provider of fruit
+             *                * (Producer)
+             *                
+             *  Contravariance => * using in keyword so T can be only input parameter not return type
+             *                    * Reversing dirction of inheritance assign base to derived
+             *                    * A Fruit eater CAN BE apple eater 
+             *                    * (Consumer)
+             */
             #endregion
         }
     }
