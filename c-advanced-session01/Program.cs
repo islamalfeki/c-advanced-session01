@@ -1,4 +1,5 @@
-﻿using c_advanced_session01.InterfaceConstraint;
+﻿using c_advanced_session01.BaseClassConstraint;
+using c_advanced_session01.InterfaceConstraint;
 
 namespace c_advanced_session01
 {
@@ -109,11 +110,22 @@ namespace c_advanced_session01
              * 
              */
 
-            AreaPrinter<Circle> areaOfCircle = new AreaPrinter<Circle>();
-            areaOfCircle.Print(new Circle(5));
+            //AreaPrinter<Circle> areaOfCircle = new AreaPrinter<Circle>();
+            //areaOfCircle.Print(new Circle(5));
 
-            AreaPrinter<Rectangle> areaOfRectangle = new AreaPrinter<Rectangle>();
-            areaOfRectangle.Print(new Rectangle(3, 4));
+            //AreaPrinter<Rectangle> areaOfRectangle = new AreaPrinter<Rectangle>();
+            //areaOfRectangle.Print(new Rectangle(3, 4));
+            #endregion
+
+            #region Q11
+            /*
+             * What is the base class constraint? Write an example
+             * where T : BaseClass requires T to be that class or derive from it
+             */
+
+            Zoo<Cat> zoo = new Zoo<Cat>();
+            zoo.MakeSound(new Cat());
+         
             #endregion
         }
     }
