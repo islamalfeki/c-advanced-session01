@@ -1,6 +1,7 @@
 ﻿using c_advanced_session01.BaseClassConstraint;
 using c_advanced_session01.ConvarianceAndContravariance;
 using c_advanced_session01.InterfaceConstraint;
+using c_advanced_session01.StaticWithGenerics;
 
 namespace c_advanced_session01
 {
@@ -209,6 +210,25 @@ namespace c_advanced_session01
              *                    * A Fruit eater CAN BE apple eater 
              *                    * (Consumer)
              */
+            #endregion
+
+            #region Q18
+            /*
+             * How do static members work in generic types?
+             * static with generics makes a copy for each type
+             */
+
+            Counter<int>.Increment();
+            Counter<int>.Increment();
+            Counter<int>.Increment();
+            Counter<int>.Increment();
+            Counter<string>.Increment();
+            Counter<string>.Increment();
+            Counter<string>.Increment();
+            Counter<string>.Increment();
+
+            Console.WriteLine(Counter<int>.Count);
+            Console.WriteLine(Counter<string>.Count);
             #endregion
         }
     }
