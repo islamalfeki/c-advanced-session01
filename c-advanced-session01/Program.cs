@@ -1,5 +1,6 @@
 ﻿using c_advanced_session01.BaseClassConstraint;
 using c_advanced_session01.ConvarianceAndContravariance;
+using c_advanced_session01.GenericInheritance;
 using c_advanced_session01.InterfaceConstraint;
 using c_advanced_session01.StaticWithGenerics;
 
@@ -218,17 +219,33 @@ namespace c_advanced_session01
              * static with generics makes a copy for each type
              */
 
-            Counter<int>.Increment();
-            Counter<int>.Increment();
-            Counter<int>.Increment();
-            Counter<int>.Increment();
-            Counter<string>.Increment();
-            Counter<string>.Increment();
-            Counter<string>.Increment();
-            Counter<string>.Increment();
+            //Counter<int>.Increment();
+            //Counter<int>.Increment();
+            //Counter<int>.Increment();
+            //Counter<int>.Increment();
+            //Counter<string>.Increment();
+            //Counter<string>.Increment();
+            //Counter<string>.Increment();
+            //Counter<string>.Increment();
 
-            Console.WriteLine(Counter<int>.Count);
-            Console.WriteLine(Counter<string>.Count);
+            //Console.WriteLine(Counter<int>.Count);
+            //Console.WriteLine(Counter<string>.Count);
+            #endregion
+
+            #region Q19
+            /*
+             * How can you inherit from a generic class?
+             * IntList inherit from MyList 
+             */
+
+            IntList intList = new IntList();
+            intList.Add(1);
+            intList.Add(2);
+            intList.Add(3);
+            intList.Add(4);
+            Console.WriteLine(intList.Count);
+            int total = intList.Sum();
+            Console.WriteLine(total);
             #endregion
         }
     }
