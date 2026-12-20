@@ -133,6 +133,18 @@ namespace c_advanced_session01
              * How do you apply multiple constraints? Write an example
              * List them after where T : separated by commas. Order: class / struct first, then base 
              * class, then interfaces, and new() last
+             * ex. Box class
+             */
+
+            #endregion
+
+            #region Q13
+            /*
+             * What does the 'default' keyword do in generics?
+             * 
+             * it gives the default value of the type
+             * reference type => null
+             * value type => 0
              */
 
             #endregion
