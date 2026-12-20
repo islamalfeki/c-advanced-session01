@@ -1,4 +1,6 @@
-﻿namespace c_advanced_session01
+﻿using c_advanced_session01.InterfaceConstraint;
+
+namespace c_advanced_session01
 {
     internal class Program
     {
@@ -96,8 +98,22 @@
              * where T : new() requires T to have a public parameterless constructor
              */
 
-            NewConstraint<List<int>> items = new NewConstraint<List<int>>();
-            List<int> list = items.Create();
+            //NewConstraint<List<int>> items = new NewConstraint<List<int>>();
+            //List<int> list = items.Create();
+            #endregion
+
+            #region Q10
+            /*
+             * What is the interface constraint? Write an example
+             * where T : Interface requires T to implement the interface, so you can call its members.
+             * 
+             */
+
+            AreaPrinter<Circle> areaOfCircle = new AreaPrinter<Circle>();
+            areaOfCircle.Print(new Circle(5));
+
+            AreaPrinter<Rectangle> areaOfRectangle = new AreaPrinter<Rectangle>();
+            areaOfRectangle.Print(new Rectangle(3, 4));
             #endregion
         }
     }
