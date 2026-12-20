@@ -148,6 +148,26 @@ namespace c_advanced_session01
              */
 
             #endregion
+
+            #region Q14
+            /*
+             *  Write a SafeList<T> that returns default when the index is invalid.
+             */
+
+            SafeList<int> values = new SafeList<int>();
+            values.Add(1);
+            values.Add(2);
+            values.Add(3);
+            Console.WriteLine(values.GetAt(0));
+            Console.WriteLine(values.GetAt(3)); // 0  default
+
+            SafeList<string> names = new SafeList<string>();
+            names.Add("Ahmed");
+            names.Add("Mohamed");
+
+            Console.WriteLine(names.GetAt(3)); // null default
+
+            #endregion
         }
     }
 }
