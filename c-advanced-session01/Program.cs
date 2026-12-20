@@ -177,9 +177,22 @@ namespace c_advanced_session01
              * out keyword means T can only be used as an output (return type), never as a method parameter
              */
 
-            IBasket<Apple> appleBasket = new AppleProvider();
-            IBasket<Fruit> fruitBasket = appleBasket;   // covariance => Assign derived to base
+            //IBasket<Apple> appleBasket = new AppleProvider();
+            //IBasket<Fruit> fruitBasket = appleBasket;   // covariance => Assign derived to base
             // Apple Basket IS A Fruit Basket
+            #endregion
+
+            #region Q16
+            /*
+             * What is contravariance? Explain the 'in' keyword
+             * Contravariance allows a method to accept arguments of a less derived type.
+             * Assigning Base to Derived
+             * In keyword means T can only be used as an input (method parameter)
+             */
+
+            IEater<Fruit> fruitEater = new FruitEater();
+            IEater<Apple> appleEater = fruitEater; // contravariance => base to derived
+            // Fruit eater can be Apple eater
             #endregion
         }
     }
