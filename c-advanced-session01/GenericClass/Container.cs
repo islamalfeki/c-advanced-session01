@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Channels;
 using System.Threading.Tasks;
 
-namespace c_advanced_session01
+namespace c_advanced_session01.GenericClass
 {
     internal class Container<T>
     {

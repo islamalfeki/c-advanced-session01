@@ -1,4 +1,5 @@
 ﻿using c_advanced_session01.BaseClassConstraint;
+using c_advanced_session01.ConvarianceAndContravariance;
 using c_advanced_session01.InterfaceConstraint;
 
 namespace c_advanced_session01
@@ -154,19 +155,31 @@ namespace c_advanced_session01
              *  Write a SafeList<T> that returns default when the index is invalid.
              */
 
-            SafeList<int> values = new SafeList<int>();
-            values.Add(1);
-            values.Add(2);
-            values.Add(3);
-            Console.WriteLine(values.GetAt(0));
-            Console.WriteLine(values.GetAt(3)); // 0  default
+            //SafeList<int> values = new SafeList<int>();
+            //values.Add(1);
+            //values.Add(2);
+            //values.Add(3);
+            //Console.WriteLine(values.GetAt(0));
+            //Console.WriteLine(values.GetAt(3)); // 0  default
 
-            SafeList<string> names = new SafeList<string>();
-            names.Add("Ahmed");
-            names.Add("Mohamed");
+            //SafeList<string> names = new SafeList<string>();
+            //names.Add("Ahmed");
+            //names.Add("Mohamed");
 
-            Console.WriteLine(names.GetAt(3)); // null default
+            //Console.WriteLine(names.GetAt(3)); // null default
 
+            #endregion
+
+            #region Q15
+            /*
+             * What is covariance? Explain the 'out' keyword
+             * Covariance allows a method to return a more derived type than originally specified
+             * out keyword means T can only be used as an output (return type), never as a method parameter
+             */
+
+            IBasket<Apple> appleBasket = new AppleProvider();
+            IBasket<Fruit> fruitBasket = appleBasket;   // covariance => Assign derived to base
+            // Apple Basket IS A Fruit Basket
             #endregion
         }
     }

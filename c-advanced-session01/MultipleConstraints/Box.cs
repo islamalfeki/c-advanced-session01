@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace c_advanced_session01
+namespace c_advanced_session01.MultipleConstraints
 {
     internal class Box<T> where T : class , IComparable , new()
     {

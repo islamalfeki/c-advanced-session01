@@ -4,10 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace c_advanced_session01
+namespace c_advanced_session01.ConvarianceAndContravariance
 {
-    internal class ClassConstraint<T> where T : class
+    internal class Apple : Fruit
     {
-        public T Value { get; set; }
     }
 }
