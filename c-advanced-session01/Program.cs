@@ -123,9 +123,18 @@ namespace c_advanced_session01
              * where T : BaseClass requires T to be that class or derive from it
              */
 
-            Zoo<Cat> zoo = new Zoo<Cat>();
-            zoo.MakeSound(new Cat());
-         
+            //Zoo<Cat> zoo = new Zoo<Cat>();
+            //zoo.MakeSound(new Cat());
+
+            #endregion
+
+            #region Q12
+            /*
+             * How do you apply multiple constraints? Write an example
+             * List them after where T : separated by commas. Order: class / struct first, then base 
+             * class, then interfaces, and new() last
+             */
+
             #endregion
         }
     }
