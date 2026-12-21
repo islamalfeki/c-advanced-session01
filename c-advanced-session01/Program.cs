@@ -1,4 +1,5 @@
 ﻿using c_advanced_session01.BaseClassConstraint;
+using c_advanced_session01.CompleteExercise;
 using c_advanced_session01.ConvarianceAndContravariance;
 using c_advanced_session01.GenericInheritance;
 using c_advanced_session01.InterfaceConstraint;
@@ -238,14 +239,34 @@ namespace c_advanced_session01
              * IntList inherit from MyList 
              */
 
-            IntList intList = new IntList();
-            intList.Add(1);
-            intList.Add(2);
-            intList.Add(3);
-            intList.Add(4);
-            Console.WriteLine(intList.Count);
-            int total = intList.Sum();
-            Console.WriteLine(total);
+            //IntList intList = new IntList();
+            //intList.Add(1);
+            //intList.Add(2);
+            //intList.Add(3);
+            //intList.Add(4);
+            //Console.WriteLine(intList.Count);
+            //int total = intList.Sum();
+            //Console.WriteLine(total);
+            #endregion
+
+            #region Q20
+            /*
+             * Complete Exercise - Create a generic Cache<TKey, TValue>
+             * with Add, Get, Remove, Contains, and expiration support.
+             */
+
+            Cache<string, int> cache = new Cache<string, int>();
+            cache.Add("a", 100, 5);
+            cache.Add("b", 300, 2);
+
+            Console.WriteLine(cache.Get("a")); //100
+            Console.WriteLine(cache.Get("b")); //300
+
+            Console.WriteLine($"Removing b: {cache.Remove("b")}"); // True
+
+            Console.WriteLine($"Cache Contains a: {cache.Contains("a")}"); // True
+            Console.WriteLine($"Cache Contains b: {cache.Contains("b")}"); // False
+
             #endregion
         }
     }
